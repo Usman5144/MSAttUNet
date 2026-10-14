@@ -1,0 +1,10 @@
+# Imported packages for the TensorFlow/Keras portion of the archived code.
+# Versions are NOT frozen here. Record versions from the original training
+# environment before claiming bitwise or environment-level reproducibility.
+tensorflow
+numpy
+pandas
+scipy
+PyYAML
+Pillow
+matplotlib

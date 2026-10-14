@@ -1,0 +1,38 @@
+# Original datasets, masks, data derivatives, and private local data
+/data/
+/datasets/
+/Dataset_BUSI_with_GT/
+/BUSI_union_masks/
+/DDTI_with_GT/
+/TN3K/
+# Checkpoints, large outputs, logs and transient files
+*.h5
+*.keras
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.zip
+*.tar.gz
+/checkpoints/
+/results/
+/smoke_results/
+/outputs/
+/logs/
+/complexity_estimates.csv
+# Credentials and local tooling
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/

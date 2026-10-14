@@ -1,0 +1,68 @@
+seed: 42
+experiment_name: ddti_external_validation
+
+data:
+  data_dir: ../data/DDTI_with_GT/all
+  image_size: [256, 256]
+  channels: 3
+  max_samples: null
+  split:
+    train: 0.7
+    val: 0.2
+    test: 0.1
+  patient_level_split: false
+  mask_suffixes: ["_mask", "-mask", "mask"]
+  image_extensions: [".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"]
+
+augmentation:
+  enable: true
+  flip_left_right: true
+  flip_up_down: false
+  rotate_90: true
+  brightness_delta: 0.08
+  contrast_lower: 0.9
+  contrast_upper: 1.1
+  gaussian_noise_std: 0.02
+
+training:
+  batch_size: 4
+  epochs: 30
+  learning_rate: 0.0001
+  early_stopping_patience: 6
+  reduce_lr_patience: 3
+  num_repeats: 1
+  save_dir: ./ddti_prototype/checkpoints
+  logs_dir: ./ddti_prototype/logs
+
+loss:
+  primary: dice_bce
+  bce_weight: 1.0
+  dice_weight: 1.0
+  focal_weight: 0.0
+  focal_gamma: 2.0
+  boundary_weight: 0.0
+
+metrics:
+  threshold: 0.5
+  hausdorff_percentile: 95
+
+models:
+  unet:
+    base_filters: 32
+    dropout: 0.1
+  resunet:
+    base_filters: 32
+    dropout: 0.1
+  attunet:
+    base_filters: 32
+    dropout: 0.1
+  ms_attunet:
+    base_filters: 32
+    dropout: 0.1
+    ms_dilations: [1, 2, 4]
+    use_global_pool: true
+  attunet_ms:
+    base_filters: 32
+    dropout: 0.1
+    ms_dilations: [1, 2, 4]
+    use_global_pool: true
