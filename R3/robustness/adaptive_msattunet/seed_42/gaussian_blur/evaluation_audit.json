@@ -1,0 +1,32 @@
+{
+  "dataset": "busi",
+  "prediction_file": "/root/MSAttUNet_R3/robustness/adaptive_msattunet/seed_42/gaussian_blur/predictions.npz",
+  "test_count": 78,
+  "lesion_positive_count": 65,
+  "empty_gt_count": 13,
+  "correct_empty_predictions": 9,
+  "false_positive_empty_gt": 4,
+  "missed_lesion_empty_predictions": 3,
+  "threshold": 0.5,
+  "prediction_shape": [
+    78,
+    256,
+    256
+  ],
+  "probability_min": 3.7948309454804985e-06,
+  "probability_max": 1.0,
+  "boundary_policy": {
+    "gt_empty": "excluded_from_HD95_ASD",
+    "gt_positive_pred_empty": "image_diagonal_penalty"
+  },
+  "empty_mask_overlap_policy": {
+    "gt_empty_pred_empty": {
+      "dice": 1.0,
+      "iou": 1.0
+    },
+    "one_empty_one_nonempty": {
+      "dice": 0.0,
+      "iou": 0.0
+    }
+  }
+}

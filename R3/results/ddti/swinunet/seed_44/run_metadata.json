@@ -1,0 +1,34 @@
+{
+  "dataset": "ddti",
+  "architecture": "Swin-Unet",
+  "backbone": "swin_tiny_patch4_window7_224",
+  "seed": 44,
+  "train_count": 186,
+  "val_count": 72,
+  "frozen_test_count": 47,
+  "common_preprocessing_size": [
+    256,
+    256
+  ],
+  "model_input_size": [
+    224,
+    224
+  ],
+  "evaluation_probability_size": [
+    256,
+    256
+  ],
+  "batch_size": 4,
+  "epochs_requested": 100,
+  "epochs_completed": 60,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + (1 - per-image soft Dice)",
+  "dice_smooth": 1e-06,
+  "parameters": 27168132,
+  "pretrained_pth": "/root/MSAttUNet_R3/external_baselines/Swin-Unet/pretrained_ckpt/swin_tiny_patch4_window7_224.pth",
+  "pretrained_sha256": "9f71c168d837d1b99dd1dc29e14990a7a9e8bdc5f673d46b04fe36fe15590ad3",
+  "torch_version": "2.3.0a0+40ec155e58.nv24.03",
+  "device": "cuda",
+  "smoke": false
+}

@@ -84,3 +84,12 @@ Ahmed, U., Adnan, M., and Haseeb, L. *MS-AttUNet: A Multi-Scale Attention-Guided
 ## License
 
 A license has not yet been selected. The authors should confirm the applicable institutional and third-party licensing requirements before adding a license file.
+
+## R3 revision
+
+The updated evaluated implementation, corrected split
+manifests, per-image experimental results, and statistical
+analysis are available in the [R3 reproducibility package](R3/README.md).
+
+Use R3 for reproducing the revised manuscript results.
+The earlier implementation is retained for historical reference.

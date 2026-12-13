@@ -1,0 +1,32 @@
+{
+  "dataset": "ddti",
+  "prediction_file": "/root/MSAttUNet_R3/predictions/ddti/swinunet/seed_42/predictions.npz",
+  "test_count": 47,
+  "lesion_positive_count": 47,
+  "empty_gt_count": 0,
+  "correct_empty_predictions": 0,
+  "false_positive_empty_gt": 0,
+  "missed_lesion_empty_predictions": 0,
+  "threshold": 0.5,
+  "prediction_shape": [
+    47,
+    256,
+    256
+  ],
+  "probability_min": 0.0031677058432251215,
+  "probability_max": 0.9758365750312805,
+  "boundary_policy": {
+    "gt_empty": "excluded_from_HD95_ASD",
+    "gt_positive_pred_empty": "image_diagonal_penalty"
+  },
+  "empty_mask_overlap_policy": {
+    "gt_empty_pred_empty": {
+      "dice": 1.0,
+      "iou": 1.0
+    },
+    "one_empty_one_nonempty": {
+      "dice": 0.0,
+      "iou": 0.0
+    }
+  }
+}

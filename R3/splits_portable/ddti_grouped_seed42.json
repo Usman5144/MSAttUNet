@@ -1,0 +1,1550 @@
+{
+  "protocol": {
+    "revision": "R3",
+    "source_protocol": {
+      "split_seed": 42,
+      "group_variable": "case_id",
+      "target_ratio": "70/20/10",
+      "case_leakage": false
+    },
+    "test_set_unchanged": true,
+    "quarantine_policy": "Conservative exclusion of all flagged exact and unresolved near-duplicate cross-partition pairs from development; test > validation > train priority; DDTI case grouping",
+    "near_candidates_are_confirmed_duplicates": false,
+    "development_counts": {
+      "train": 186,
+      "val": 72,
+      "test": 47
+    }
+  },
+  "train": [
+    {
+      "image": "data/DDTI_with_GT/all/102_1.png",
+      "mask": "data/DDTI_with_GT/all/102_1_mask.png",
+      "case_id": "102"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/104_1.png",
+      "mask": "data/DDTI_with_GT/all/104_1_mask.png",
+      "case_id": "104"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/109_1.png",
+      "mask": "data/DDTI_with_GT/all/109_1_mask.png",
+      "case_id": "109"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/10_1.png",
+      "mask": "data/DDTI_with_GT/all/10_1_mask.png",
+      "case_id": "10"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/110_1.png",
+      "mask": "data/DDTI_with_GT/all/110_1_mask.png",
+      "case_id": "110"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/111_1.png",
+      "mask": "data/DDTI_with_GT/all/111_1_mask.png",
+      "case_id": "111"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/117_1.png",
+      "mask": "data/DDTI_with_GT/all/117_1_mask.png",
+      "case_id": "117"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/118_1.png",
+      "mask": "data/DDTI_with_GT/all/118_1_mask.png",
+      "case_id": "118"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/11_1.png",
+      "mask": "data/DDTI_with_GT/all/11_1_mask.png",
+      "case_id": "11"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/121_1.png",
+      "mask": "data/DDTI_with_GT/all/121_1_mask.png",
+      "case_id": "121"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/123_1.png",
+      "mask": "data/DDTI_with_GT/all/123_1_mask.png",
+      "case_id": "123"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/124_1.png",
+      "mask": "data/DDTI_with_GT/all/124_1_mask.png",
+      "case_id": "124"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/125_1.png",
+      "mask": "data/DDTI_with_GT/all/125_1_mask.png",
+      "case_id": "125"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/126_1.png",
+      "mask": "data/DDTI_with_GT/all/126_1_mask.png",
+      "case_id": "126"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/129_1.png",
+      "mask": "data/DDTI_with_GT/all/129_1_mask.png",
+      "case_id": "129"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/129_2.png",
+      "mask": "data/DDTI_with_GT/all/129_2_mask.png",
+      "case_id": "129"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/12_1.png",
+      "mask": "data/DDTI_with_GT/all/12_1_mask.png",
+      "case_id": "12"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/132_1.png",
+      "mask": "data/DDTI_with_GT/all/132_1_mask.png",
+      "case_id": "132"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/132_2.png",
+      "mask": "data/DDTI_with_GT/all/132_2_mask.png",
+      "case_id": "132"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/133_1.png",
+      "mask": "data/DDTI_with_GT/all/133_1_mask.png",
+      "case_id": "133"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/134_1.png",
+      "mask": "data/DDTI_with_GT/all/134_1_mask.png",
+      "case_id": "134"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/136_1.png",
+      "mask": "data/DDTI_with_GT/all/136_1_mask.png",
+      "case_id": "136"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/137_1.png",
+      "mask": "data/DDTI_with_GT/all/137_1_mask.png",
+      "case_id": "137"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/142_1.png",
+      "mask": "data/DDTI_with_GT/all/142_1_mask.png",
+      "case_id": "142"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/142_2.png",
+      "mask": "data/DDTI_with_GT/all/142_2_mask.png",
+      "case_id": "142"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/144_1.png",
+      "mask": "data/DDTI_with_GT/all/144_1_mask.png",
+      "case_id": "144"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/145_1.png",
+      "mask": "data/DDTI_with_GT/all/145_1_mask.png",
+      "case_id": "145"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/147_1.png",
+      "mask": "data/DDTI_with_GT/all/147_1_mask.png",
+      "case_id": "147"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/149_1.png",
+      "mask": "data/DDTI_with_GT/all/149_1_mask.png",
+      "case_id": "149"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/14_1.png",
+      "mask": "data/DDTI_with_GT/all/14_1_mask.png",
+      "case_id": "14"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/152_1.png",
+      "mask": "data/DDTI_with_GT/all/152_1_mask.png",
+      "case_id": "152"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/155_1.png",
+      "mask": "data/DDTI_with_GT/all/155_1_mask.png",
+      "case_id": "155"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/159_1.png",
+      "mask": "data/DDTI_with_GT/all/159_1_mask.png",
+      "case_id": "159"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/160_1.png",
+      "mask": "data/DDTI_with_GT/all/160_1_mask.png",
+      "case_id": "160"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/162_1.png",
+      "mask": "data/DDTI_with_GT/all/162_1_mask.png",
+      "case_id": "162"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/163_1.png",
+      "mask": "data/DDTI_with_GT/all/163_1_mask.png",
+      "case_id": "163"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/163_2.png",
+      "mask": "data/DDTI_with_GT/all/163_2_mask.png",
+      "case_id": "163"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/167_1.png",
+      "mask": "data/DDTI_with_GT/all/167_1_mask.png",
+      "case_id": "167"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/172_1.png",
+      "mask": "data/DDTI_with_GT/all/172_1_mask.png",
+      "case_id": "172"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/179_1.png",
+      "mask": "data/DDTI_with_GT/all/179_1_mask.png",
+      "case_id": "179"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/182_1.png",
+      "mask": "data/DDTI_with_GT/all/182_1_mask.png",
+      "case_id": "182"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/186_1.png",
+      "mask": "data/DDTI_with_GT/all/186_1_mask.png",
+      "case_id": "186"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/187_1.png",
+      "mask": "data/DDTI_with_GT/all/187_1_mask.png",
+      "case_id": "187"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/188_1.png",
+      "mask": "data/DDTI_with_GT/all/188_1_mask.png",
+      "case_id": "188"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/189_1.png",
+      "mask": "data/DDTI_with_GT/all/189_1_mask.png",
+      "case_id": "189"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/189_2.png",
+      "mask": "data/DDTI_with_GT/all/189_2_mask.png",
+      "case_id": "189"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/18_1.png",
+      "mask": "data/DDTI_with_GT/all/18_1_mask.png",
+      "case_id": "18"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/190_1.png",
+      "mask": "data/DDTI_with_GT/all/190_1_mask.png",
+      "case_id": "190"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/194_1.png",
+      "mask": "data/DDTI_with_GT/all/194_1_mask.png",
+      "case_id": "194"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/196_1.png",
+      "mask": "data/DDTI_with_GT/all/196_1_mask.png",
+      "case_id": "196"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/200_1.png",
+      "mask": "data/DDTI_with_GT/all/200_1_mask.png",
+      "case_id": "200"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/201_1.png",
+      "mask": "data/DDTI_with_GT/all/201_1_mask.png",
+      "case_id": "201"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/204_1.png",
+      "mask": "data/DDTI_with_GT/all/204_1_mask.png",
+      "case_id": "204"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/206_1.png",
+      "mask": "data/DDTI_with_GT/all/206_1_mask.png",
+      "case_id": "206"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/208_1.png",
+      "mask": "data/DDTI_with_GT/all/208_1_mask.png",
+      "case_id": "208"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/209_1.png",
+      "mask": "data/DDTI_with_GT/all/209_1_mask.png",
+      "case_id": "209"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/209_2.png",
+      "mask": "data/DDTI_with_GT/all/209_2_mask.png",
+      "case_id": "209"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/211_1.png",
+      "mask": "data/DDTI_with_GT/all/211_1_mask.png",
+      "case_id": "211"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/215_1.png",
+      "mask": "data/DDTI_with_GT/all/215_1_mask.png",
+      "case_id": "215"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/217_1.png",
+      "mask": "data/DDTI_with_GT/all/217_1_mask.png",
+      "case_id": "217"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/219_1.png",
+      "mask": "data/DDTI_with_GT/all/219_1_mask.png",
+      "case_id": "219"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/221_1.png",
+      "mask": "data/DDTI_with_GT/all/221_1_mask.png",
+      "case_id": "221"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/222_1.png",
+      "mask": "data/DDTI_with_GT/all/222_1_mask.png",
+      "case_id": "222"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/223_1.png",
+      "mask": "data/DDTI_with_GT/all/223_1_mask.png",
+      "case_id": "223"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/224_1.png",
+      "mask": "data/DDTI_with_GT/all/224_1_mask.png",
+      "case_id": "224"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/226_1.png",
+      "mask": "data/DDTI_with_GT/all/226_1_mask.png",
+      "case_id": "226"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/228_1.png",
+      "mask": "data/DDTI_with_GT/all/228_1_mask.png",
+      "case_id": "228"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/230_1.png",
+      "mask": "data/DDTI_with_GT/all/230_1_mask.png",
+      "case_id": "230"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/230_2.png",
+      "mask": "data/DDTI_with_GT/all/230_2_mask.png",
+      "case_id": "230"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/236_1.png",
+      "mask": "data/DDTI_with_GT/all/236_1_mask.png",
+      "case_id": "236"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/238_1.png",
+      "mask": "data/DDTI_with_GT/all/238_1_mask.png",
+      "case_id": "238"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/240_1.png",
+      "mask": "data/DDTI_with_GT/all/240_1_mask.png",
+      "case_id": "240"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/242_1.png",
+      "mask": "data/DDTI_with_GT/all/242_1_mask.png",
+      "case_id": "242"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/243_1.png",
+      "mask": "data/DDTI_with_GT/all/243_1_mask.png",
+      "case_id": "243"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/244_1.png",
+      "mask": "data/DDTI_with_GT/all/244_1_mask.png",
+      "case_id": "244"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/245_1.png",
+      "mask": "data/DDTI_with_GT/all/245_1_mask.png",
+      "case_id": "245"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/246_1.png",
+      "mask": "data/DDTI_with_GT/all/246_1_mask.png",
+      "case_id": "246"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/247_1.png",
+      "mask": "data/DDTI_with_GT/all/247_1_mask.png",
+      "case_id": "247"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/255_1.png",
+      "mask": "data/DDTI_with_GT/all/255_1_mask.png",
+      "case_id": "255"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/256_1.png",
+      "mask": "data/DDTI_with_GT/all/256_1_mask.png",
+      "case_id": "256"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/257_1.png",
+      "mask": "data/DDTI_with_GT/all/257_1_mask.png",
+      "case_id": "257"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/259_1.png",
+      "mask": "data/DDTI_with_GT/all/259_1_mask.png",
+      "case_id": "259"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/260_1.png",
+      "mask": "data/DDTI_with_GT/all/260_1_mask.png",
+      "case_id": "260"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/261_1.png",
+      "mask": "data/DDTI_with_GT/all/261_1_mask.png",
+      "case_id": "261"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/262_1.png",
+      "mask": "data/DDTI_with_GT/all/262_1_mask.png",
+      "case_id": "262"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/263_1.png",
+      "mask": "data/DDTI_with_GT/all/263_1_mask.png",
+      "case_id": "263"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/266_1.png",
+      "mask": "data/DDTI_with_GT/all/266_1_mask.png",
+      "case_id": "266"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/266_2.png",
+      "mask": "data/DDTI_with_GT/all/266_2_mask.png",
+      "case_id": "266"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/268_1.png",
+      "mask": "data/DDTI_with_GT/all/268_1_mask.png",
+      "case_id": "268"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/269_1.png",
+      "mask": "data/DDTI_with_GT/all/269_1_mask.png",
+      "case_id": "269"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/270_1.png",
+      "mask": "data/DDTI_with_GT/all/270_1_mask.png",
+      "case_id": "270"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/273_1.png",
+      "mask": "data/DDTI_with_GT/all/273_1_mask.png",
+      "case_id": "273"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/274_1.png",
+      "mask": "data/DDTI_with_GT/all/274_1_mask.png",
+      "case_id": "274"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/275_1.png",
+      "mask": "data/DDTI_with_GT/all/275_1_mask.png",
+      "case_id": "275"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/278_1.png",
+      "mask": "data/DDTI_with_GT/all/278_1_mask.png",
+      "case_id": "278"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/279_1.png",
+      "mask": "data/DDTI_with_GT/all/279_1_mask.png",
+      "case_id": "279"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/281_1.png",
+      "mask": "data/DDTI_with_GT/all/281_1_mask.png",
+      "case_id": "281"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/283_1.png",
+      "mask": "data/DDTI_with_GT/all/283_1_mask.png",
+      "case_id": "283"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/286_1.png",
+      "mask": "data/DDTI_with_GT/all/286_1_mask.png",
+      "case_id": "286"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/287_1.png",
+      "mask": "data/DDTI_with_GT/all/287_1_mask.png",
+      "case_id": "287"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/289_1.png",
+      "mask": "data/DDTI_with_GT/all/289_1_mask.png",
+      "case_id": "289"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/28_1.png",
+      "mask": "data/DDTI_with_GT/all/28_1_mask.png",
+      "case_id": "28"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/291_1.png",
+      "mask": "data/DDTI_with_GT/all/291_1_mask.png",
+      "case_id": "291"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/294_1.png",
+      "mask": "data/DDTI_with_GT/all/294_1_mask.png",
+      "case_id": "294"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/294_2.png",
+      "mask": "data/DDTI_with_GT/all/294_2_mask.png",
+      "case_id": "294"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/294_3.png",
+      "mask": "data/DDTI_with_GT/all/294_3_mask.png",
+      "case_id": "294"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/297_1.png",
+      "mask": "data/DDTI_with_GT/all/297_1_mask.png",
+      "case_id": "297"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/298_1.png",
+      "mask": "data/DDTI_with_GT/all/298_1_mask.png",
+      "case_id": "298"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/300_1.png",
+      "mask": "data/DDTI_with_GT/all/300_1_mask.png",
+      "case_id": "300"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/302_1.png",
+      "mask": "data/DDTI_with_GT/all/302_1_mask.png",
+      "case_id": "302"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/307_1.png",
+      "mask": "data/DDTI_with_GT/all/307_1_mask.png",
+      "case_id": "307"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/308_1.png",
+      "mask": "data/DDTI_with_GT/all/308_1_mask.png",
+      "case_id": "308"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/309_1.png",
+      "mask": "data/DDTI_with_GT/all/309_1_mask.png",
+      "case_id": "309"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/30_1.png",
+      "mask": "data/DDTI_with_GT/all/30_1_mask.png",
+      "case_id": "30"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/311_1.png",
+      "mask": "data/DDTI_with_GT/all/311_1_mask.png",
+      "case_id": "311"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/314_1.png",
+      "mask": "data/DDTI_with_GT/all/314_1_mask.png",
+      "case_id": "314"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/317_1.png",
+      "mask": "data/DDTI_with_GT/all/317_1_mask.png",
+      "case_id": "317"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/317_2.png",
+      "mask": "data/DDTI_with_GT/all/317_2_mask.png",
+      "case_id": "317"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/318_1.png",
+      "mask": "data/DDTI_with_GT/all/318_1_mask.png",
+      "case_id": "318"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/318_2.png",
+      "mask": "data/DDTI_with_GT/all/318_2_mask.png",
+      "case_id": "318"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/319_1.png",
+      "mask": "data/DDTI_with_GT/all/319_1_mask.png",
+      "case_id": "319"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/319_2.png",
+      "mask": "data/DDTI_with_GT/all/319_2_mask.png",
+      "case_id": "319"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/32_1.png",
+      "mask": "data/DDTI_with_GT/all/32_1_mask.png",
+      "case_id": "32"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/332_1.png",
+      "mask": "data/DDTI_with_GT/all/332_1_mask.png",
+      "case_id": "332"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/333_1.png",
+      "mask": "data/DDTI_with_GT/all/333_1_mask.png",
+      "case_id": "333"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/335_1.png",
+      "mask": "data/DDTI_with_GT/all/335_1_mask.png",
+      "case_id": "335"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/335_2.png",
+      "mask": "data/DDTI_with_GT/all/335_2_mask.png",
+      "case_id": "335"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/338_1.png",
+      "mask": "data/DDTI_with_GT/all/338_1_mask.png",
+      "case_id": "338"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/338_2.png",
+      "mask": "data/DDTI_with_GT/all/338_2_mask.png",
+      "case_id": "338"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/340_1.png",
+      "mask": "data/DDTI_with_GT/all/340_1_mask.png",
+      "case_id": "340"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/344_1.png",
+      "mask": "data/DDTI_with_GT/all/344_1_mask.png",
+      "case_id": "344"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/346_1.png",
+      "mask": "data/DDTI_with_GT/all/346_1_mask.png",
+      "case_id": "346"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/347_1.png",
+      "mask": "data/DDTI_with_GT/all/347_1_mask.png",
+      "case_id": "347"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/347_2.png",
+      "mask": "data/DDTI_with_GT/all/347_2_mask.png",
+      "case_id": "347"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/34_1.png",
+      "mask": "data/DDTI_with_GT/all/34_1_mask.png",
+      "case_id": "34"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/352_1.png",
+      "mask": "data/DDTI_with_GT/all/352_1_mask.png",
+      "case_id": "352"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/354_1.png",
+      "mask": "data/DDTI_with_GT/all/354_1_mask.png",
+      "case_id": "354"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/356_1.png",
+      "mask": "data/DDTI_with_GT/all/356_1_mask.png",
+      "case_id": "356"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/358_1.png",
+      "mask": "data/DDTI_with_GT/all/358_1_mask.png",
+      "case_id": "358"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/358_2.png",
+      "mask": "data/DDTI_with_GT/all/358_2_mask.png",
+      "case_id": "358"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/35_1.png",
+      "mask": "data/DDTI_with_GT/all/35_1_mask.png",
+      "case_id": "35"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/363_1.png",
+      "mask": "data/DDTI_with_GT/all/363_1_mask.png",
+      "case_id": "363"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/365_1.png",
+      "mask": "data/DDTI_with_GT/all/365_1_mask.png",
+      "case_id": "365"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/371_1.png",
+      "mask": "data/DDTI_with_GT/all/371_1_mask.png",
+      "case_id": "371"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/371_2.png",
+      "mask": "data/DDTI_with_GT/all/371_2_mask.png",
+      "case_id": "371"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/372_1.png",
+      "mask": "data/DDTI_with_GT/all/372_1_mask.png",
+      "case_id": "372"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/375_1.png",
+      "mask": "data/DDTI_with_GT/all/375_1_mask.png",
+      "case_id": "375"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/381_1.png",
+      "mask": "data/DDTI_with_GT/all/381_1_mask.png",
+      "case_id": "381"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/381_2.png",
+      "mask": "data/DDTI_with_GT/all/381_2_mask.png",
+      "case_id": "381"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/38_1.png",
+      "mask": "data/DDTI_with_GT/all/38_1_mask.png",
+      "case_id": "38"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/390_1.png",
+      "mask": "data/DDTI_with_GT/all/390_1_mask.png",
+      "case_id": "390"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/394_1.png",
+      "mask": "data/DDTI_with_GT/all/394_1_mask.png",
+      "case_id": "394"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/399_1.png",
+      "mask": "data/DDTI_with_GT/all/399_1_mask.png",
+      "case_id": "399"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/39_1.png",
+      "mask": "data/DDTI_with_GT/all/39_1_mask.png",
+      "case_id": "39"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/3_1.png",
+      "mask": "data/DDTI_with_GT/all/3_1_mask.png",
+      "case_id": "3"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/43_1.png",
+      "mask": "data/DDTI_with_GT/all/43_1_mask.png",
+      "case_id": "43"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/46_1.png",
+      "mask": "data/DDTI_with_GT/all/46_1_mask.png",
+      "case_id": "46"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/47_1.png",
+      "mask": "data/DDTI_with_GT/all/47_1_mask.png",
+      "case_id": "47"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/48_1.png",
+      "mask": "data/DDTI_with_GT/all/48_1_mask.png",
+      "case_id": "48"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/4_1.png",
+      "mask": "data/DDTI_with_GT/all/4_1_mask.png",
+      "case_id": "4"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/57_1.png",
+      "mask": "data/DDTI_with_GT/all/57_1_mask.png",
+      "case_id": "57"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/59_1.png",
+      "mask": "data/DDTI_with_GT/all/59_1_mask.png",
+      "case_id": "59"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/5_1.png",
+      "mask": "data/DDTI_with_GT/all/5_1_mask.png",
+      "case_id": "5"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/60_1.png",
+      "mask": "data/DDTI_with_GT/all/60_1_mask.png",
+      "case_id": "60"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/61_1.png",
+      "mask": "data/DDTI_with_GT/all/61_1_mask.png",
+      "case_id": "61"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/63_1.png",
+      "mask": "data/DDTI_with_GT/all/63_1_mask.png",
+      "case_id": "63"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/68_1.png",
+      "mask": "data/DDTI_with_GT/all/68_1_mask.png",
+      "case_id": "68"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/69_1.png",
+      "mask": "data/DDTI_with_GT/all/69_1_mask.png",
+      "case_id": "69"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/69_2.png",
+      "mask": "data/DDTI_with_GT/all/69_2_mask.png",
+      "case_id": "69"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/69_3.png",
+      "mask": "data/DDTI_with_GT/all/69_3_mask.png",
+      "case_id": "69"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/6_1.png",
+      "mask": "data/DDTI_with_GT/all/6_1_mask.png",
+      "case_id": "6"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/70_1.png",
+      "mask": "data/DDTI_with_GT/all/70_1_mask.png",
+      "case_id": "70"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/72_1.png",
+      "mask": "data/DDTI_with_GT/all/72_1_mask.png",
+      "case_id": "72"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/73_1.png",
+      "mask": "data/DDTI_with_GT/all/73_1_mask.png",
+      "case_id": "73"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/76_1.png",
+      "mask": "data/DDTI_with_GT/all/76_1_mask.png",
+      "case_id": "76"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/77_1.png",
+      "mask": "data/DDTI_with_GT/all/77_1_mask.png",
+      "case_id": "77"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/79_1.png",
+      "mask": "data/DDTI_with_GT/all/79_1_mask.png",
+      "case_id": "79"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/7_1.png",
+      "mask": "data/DDTI_with_GT/all/7_1_mask.png",
+      "case_id": "7"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/82_1.png",
+      "mask": "data/DDTI_with_GT/all/82_1_mask.png",
+      "case_id": "82"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/83_1.png",
+      "mask": "data/DDTI_with_GT/all/83_1_mask.png",
+      "case_id": "83"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/84_1.png",
+      "mask": "data/DDTI_with_GT/all/84_1_mask.png",
+      "case_id": "84"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/85_1.png",
+      "mask": "data/DDTI_with_GT/all/85_1_mask.png",
+      "case_id": "85"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/85_2.png",
+      "mask": "data/DDTI_with_GT/all/85_2_mask.png",
+      "case_id": "85"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/93_1.png",
+      "mask": "data/DDTI_with_GT/all/93_1_mask.png",
+      "case_id": "93"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/93_2.png",
+      "mask": "data/DDTI_with_GT/all/93_2_mask.png",
+      "case_id": "93"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/95_1.png",
+      "mask": "data/DDTI_with_GT/all/95_1_mask.png",
+      "case_id": "95"
+    }
+  ],
+  "val": [
+    {
+      "image": "data/DDTI_with_GT/all/101_1.png",
+      "mask": "data/DDTI_with_GT/all/101_1_mask.png",
+      "case_id": "101"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/103_1.png",
+      "mask": "data/DDTI_with_GT/all/103_1_mask.png",
+      "case_id": "103"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/105_1.png",
+      "mask": "data/DDTI_with_GT/all/105_1_mask.png",
+      "case_id": "105"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/112_1.png",
+      "mask": "data/DDTI_with_GT/all/112_1_mask.png",
+      "case_id": "112"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/113_1.png",
+      "mask": "data/DDTI_with_GT/all/113_1_mask.png",
+      "case_id": "113"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/115_1.png",
+      "mask": "data/DDTI_with_GT/all/115_1_mask.png",
+      "case_id": "115"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/128_1.png",
+      "mask": "data/DDTI_with_GT/all/128_1_mask.png",
+      "case_id": "128"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/138_1.png",
+      "mask": "data/DDTI_with_GT/all/138_1_mask.png",
+      "case_id": "138"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/138_2.png",
+      "mask": "data/DDTI_with_GT/all/138_2_mask.png",
+      "case_id": "138"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/13_1.png",
+      "mask": "data/DDTI_with_GT/all/13_1_mask.png",
+      "case_id": "13"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/140_1.png",
+      "mask": "data/DDTI_with_GT/all/140_1_mask.png",
+      "case_id": "140"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/150_1.png",
+      "mask": "data/DDTI_with_GT/all/150_1_mask.png",
+      "case_id": "150"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/15_1.png",
+      "mask": "data/DDTI_with_GT/all/15_1_mask.png",
+      "case_id": "15"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/168_1.png",
+      "mask": "data/DDTI_with_GT/all/168_1_mask.png",
+      "case_id": "168"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/169_1.png",
+      "mask": "data/DDTI_with_GT/all/169_1_mask.png",
+      "case_id": "169"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/174_1.png",
+      "mask": "data/DDTI_with_GT/all/174_1_mask.png",
+      "case_id": "174"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/17_1.png",
+      "mask": "data/DDTI_with_GT/all/17_1_mask.png",
+      "case_id": "17"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/181_1.png",
+      "mask": "data/DDTI_with_GT/all/181_1_mask.png",
+      "case_id": "181"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/184_1.png",
+      "mask": "data/DDTI_with_GT/all/184_1_mask.png",
+      "case_id": "184"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/192_1.png",
+      "mask": "data/DDTI_with_GT/all/192_1_mask.png",
+      "case_id": "192"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/195_1.png",
+      "mask": "data/DDTI_with_GT/all/195_1_mask.png",
+      "case_id": "195"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/199_1.png",
+      "mask": "data/DDTI_with_GT/all/199_1_mask.png",
+      "case_id": "199"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/203_1.png",
+      "mask": "data/DDTI_with_GT/all/203_1_mask.png",
+      "case_id": "203"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/207_1.png",
+      "mask": "data/DDTI_with_GT/all/207_1_mask.png",
+      "case_id": "207"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/20_1.png",
+      "mask": "data/DDTI_with_GT/all/20_1_mask.png",
+      "case_id": "20"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/212_1.png",
+      "mask": "data/DDTI_with_GT/all/212_1_mask.png",
+      "case_id": "212"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/220_1.png",
+      "mask": "data/DDTI_with_GT/all/220_1_mask.png",
+      "case_id": "220"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/227_1.png",
+      "mask": "data/DDTI_with_GT/all/227_1_mask.png",
+      "case_id": "227"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/227_2.png",
+      "mask": "data/DDTI_with_GT/all/227_2_mask.png",
+      "case_id": "227"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/229_1.png",
+      "mask": "data/DDTI_with_GT/all/229_1_mask.png",
+      "case_id": "229"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/22_1.png",
+      "mask": "data/DDTI_with_GT/all/22_1_mask.png",
+      "case_id": "22"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/232_1.png",
+      "mask": "data/DDTI_with_GT/all/232_1_mask.png",
+      "case_id": "232"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/239_1.png",
+      "mask": "data/DDTI_with_GT/all/239_1_mask.png",
+      "case_id": "239"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/249_1.png",
+      "mask": "data/DDTI_with_GT/all/249_1_mask.png",
+      "case_id": "249"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/24_1.png",
+      "mask": "data/DDTI_with_GT/all/24_1_mask.png",
+      "case_id": "24"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/250_1.png",
+      "mask": "data/DDTI_with_GT/all/250_1_mask.png",
+      "case_id": "250"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/252_1.png",
+      "mask": "data/DDTI_with_GT/all/252_1_mask.png",
+      "case_id": "252"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/253_1.png",
+      "mask": "data/DDTI_with_GT/all/253_1_mask.png",
+      "case_id": "253"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/258_1.png",
+      "mask": "data/DDTI_with_GT/all/258_1_mask.png",
+      "case_id": "258"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/265_1.png",
+      "mask": "data/DDTI_with_GT/all/265_1_mask.png",
+      "case_id": "265"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/280_1.png",
+      "mask": "data/DDTI_with_GT/all/280_1_mask.png",
+      "case_id": "280"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/285_1.png",
+      "mask": "data/DDTI_with_GT/all/285_1_mask.png",
+      "case_id": "285"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/292_1.png",
+      "mask": "data/DDTI_with_GT/all/292_1_mask.png",
+      "case_id": "292"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/299_1.png",
+      "mask": "data/DDTI_with_GT/all/299_1_mask.png",
+      "case_id": "299"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/312_1.png",
+      "mask": "data/DDTI_with_GT/all/312_1_mask.png",
+      "case_id": "312"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/315_1.png",
+      "mask": "data/DDTI_with_GT/all/315_1_mask.png",
+      "case_id": "315"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/315_2.png",
+      "mask": "data/DDTI_with_GT/all/315_2_mask.png",
+      "case_id": "315"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/323_1.png",
+      "mask": "data/DDTI_with_GT/all/323_1_mask.png",
+      "case_id": "323"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/329_1.png",
+      "mask": "data/DDTI_with_GT/all/329_1_mask.png",
+      "case_id": "329"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/339_1.png",
+      "mask": "data/DDTI_with_GT/all/339_1_mask.png",
+      "case_id": "339"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/342_1.png",
+      "mask": "data/DDTI_with_GT/all/342_1_mask.png",
+      "case_id": "342"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/345_1.png",
+      "mask": "data/DDTI_with_GT/all/345_1_mask.png",
+      "case_id": "345"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/369_1.png",
+      "mask": "data/DDTI_with_GT/all/369_1_mask.png",
+      "case_id": "369"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/374_1.png",
+      "mask": "data/DDTI_with_GT/all/374_1_mask.png",
+      "case_id": "374"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/379_1.png",
+      "mask": "data/DDTI_with_GT/all/379_1_mask.png",
+      "case_id": "379"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/388_1.png",
+      "mask": "data/DDTI_with_GT/all/388_1_mask.png",
+      "case_id": "388"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/397_1.png",
+      "mask": "data/DDTI_with_GT/all/397_1_mask.png",
+      "case_id": "397"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/40_1.png",
+      "mask": "data/DDTI_with_GT/all/40_1_mask.png",
+      "case_id": "40"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/51_1.png",
+      "mask": "data/DDTI_with_GT/all/51_1_mask.png",
+      "case_id": "51"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/53_1.png",
+      "mask": "data/DDTI_with_GT/all/53_1_mask.png",
+      "case_id": "53"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/58_1.png",
+      "mask": "data/DDTI_with_GT/all/58_1_mask.png",
+      "case_id": "58"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/58_2.png",
+      "mask": "data/DDTI_with_GT/all/58_2_mask.png",
+      "case_id": "58"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/64_1.png",
+      "mask": "data/DDTI_with_GT/all/64_1_mask.png",
+      "case_id": "64"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/64_2.png",
+      "mask": "data/DDTI_with_GT/all/64_2_mask.png",
+      "case_id": "64"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/64_3.png",
+      "mask": "data/DDTI_with_GT/all/64_3_mask.png",
+      "case_id": "64"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/66_1.png",
+      "mask": "data/DDTI_with_GT/all/66_1_mask.png",
+      "case_id": "66"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/71_1.png",
+      "mask": "data/DDTI_with_GT/all/71_1_mask.png",
+      "case_id": "71"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/74_1.png",
+      "mask": "data/DDTI_with_GT/all/74_1_mask.png",
+      "case_id": "74"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/75_1.png",
+      "mask": "data/DDTI_with_GT/all/75_1_mask.png",
+      "case_id": "75"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/75_2.png",
+      "mask": "data/DDTI_with_GT/all/75_2_mask.png",
+      "case_id": "75"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/87_1.png",
+      "mask": "data/DDTI_with_GT/all/87_1_mask.png",
+      "case_id": "87"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/89_1.png",
+      "mask": "data/DDTI_with_GT/all/89_1_mask.png",
+      "case_id": "89"
+    }
+  ],
+  "test": [
+    {
+      "image": "data/DDTI_with_GT/all/107_1.png",
+      "mask": "data/DDTI_with_GT/all/107_1_mask.png",
+      "case_id": "107"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/116_1.png",
+      "mask": "data/DDTI_with_GT/all/116_1_mask.png",
+      "case_id": "116"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/119_1.png",
+      "mask": "data/DDTI_with_GT/all/119_1_mask.png",
+      "case_id": "119"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/122_1.png",
+      "mask": "data/DDTI_with_GT/all/122_1_mask.png",
+      "case_id": "122"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/122_2.png",
+      "mask": "data/DDTI_with_GT/all/122_2_mask.png",
+      "case_id": "122"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/127_1.png",
+      "mask": "data/DDTI_with_GT/all/127_1_mask.png",
+      "case_id": "127"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/135_1.png",
+      "mask": "data/DDTI_with_GT/all/135_1_mask.png",
+      "case_id": "135"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/141_1.png",
+      "mask": "data/DDTI_with_GT/all/141_1_mask.png",
+      "case_id": "141"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/154_1.png",
+      "mask": "data/DDTI_with_GT/all/154_1_mask.png",
+      "case_id": "154"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/166_1.png",
+      "mask": "data/DDTI_with_GT/all/166_1_mask.png",
+      "case_id": "166"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/16_1.png",
+      "mask": "data/DDTI_with_GT/all/16_1_mask.png",
+      "case_id": "16"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/170_1.png",
+      "mask": "data/DDTI_with_GT/all/170_1_mask.png",
+      "case_id": "170"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/171_1.png",
+      "mask": "data/DDTI_with_GT/all/171_1_mask.png",
+      "case_id": "171"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/176_1.png",
+      "mask": "data/DDTI_with_GT/all/176_1_mask.png",
+      "case_id": "176"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/185_1.png",
+      "mask": "data/DDTI_with_GT/all/185_1_mask.png",
+      "case_id": "185"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/1_1.png",
+      "mask": "data/DDTI_with_GT/all/1_1_mask.png",
+      "case_id": "1"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/1_2.png",
+      "mask": "data/DDTI_with_GT/all/1_2_mask.png",
+      "case_id": "1"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/202_1.png",
+      "mask": "data/DDTI_with_GT/all/202_1_mask.png",
+      "case_id": "202"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/205_1.png",
+      "mask": "data/DDTI_with_GT/all/205_1_mask.png",
+      "case_id": "205"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/214_1.png",
+      "mask": "data/DDTI_with_GT/all/214_1_mask.png",
+      "case_id": "214"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/235_1.png",
+      "mask": "data/DDTI_with_GT/all/235_1_mask.png",
+      "case_id": "235"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/241_1.png",
+      "mask": "data/DDTI_with_GT/all/241_1_mask.png",
+      "case_id": "241"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/26_1.png",
+      "mask": "data/DDTI_with_GT/all/26_1_mask.png",
+      "case_id": "26"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/276_1.png",
+      "mask": "data/DDTI_with_GT/all/276_1_mask.png",
+      "case_id": "276"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/290_1.png",
+      "mask": "data/DDTI_with_GT/all/290_1_mask.png",
+      "case_id": "290"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/29_1.png",
+      "mask": "data/DDTI_with_GT/all/29_1_mask.png",
+      "case_id": "29"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/2_1.png",
+      "mask": "data/DDTI_with_GT/all/2_1_mask.png",
+      "case_id": "2"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/301_1.png",
+      "mask": "data/DDTI_with_GT/all/301_1_mask.png",
+      "case_id": "301"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/306_1.png",
+      "mask": "data/DDTI_with_GT/all/306_1_mask.png",
+      "case_id": "306"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/316_1.png",
+      "mask": "data/DDTI_with_GT/all/316_1_mask.png",
+      "case_id": "316"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/336_2.png",
+      "mask": "data/DDTI_with_GT/all/336_2_mask.png",
+      "case_id": "336"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/359_1.png",
+      "mask": "data/DDTI_with_GT/all/359_1_mask.png",
+      "case_id": "359"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/359_2.png",
+      "mask": "data/DDTI_with_GT/all/359_2_mask.png",
+      "case_id": "359"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/370_1.png",
+      "mask": "data/DDTI_with_GT/all/370_1_mask.png",
+      "case_id": "370"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/392_1.png",
+      "mask": "data/DDTI_with_GT/all/392_1_mask.png",
+      "case_id": "392"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/396_1.png",
+      "mask": "data/DDTI_with_GT/all/396_1_mask.png",
+      "case_id": "396"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/52_1.png",
+      "mask": "data/DDTI_with_GT/all/52_1_mask.png",
+      "case_id": "52"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/62_1.png",
+      "mask": "data/DDTI_with_GT/all/62_1_mask.png",
+      "case_id": "62"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/62_2.png",
+      "mask": "data/DDTI_with_GT/all/62_2_mask.png",
+      "case_id": "62"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/62_3.png",
+      "mask": "data/DDTI_with_GT/all/62_3_mask.png",
+      "case_id": "62"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/78_1.png",
+      "mask": "data/DDTI_with_GT/all/78_1_mask.png",
+      "case_id": "78"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/80_1.png",
+      "mask": "data/DDTI_with_GT/all/80_1_mask.png",
+      "case_id": "80"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/80_2.png",
+      "mask": "data/DDTI_with_GT/all/80_2_mask.png",
+      "case_id": "80"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/81_1.png",
+      "mask": "data/DDTI_with_GT/all/81_1_mask.png",
+      "case_id": "81"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/81_2.png",
+      "mask": "data/DDTI_with_GT/all/81_2_mask.png",
+      "case_id": "81"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/96_1.png",
+      "mask": "data/DDTI_with_GT/all/96_1_mask.png",
+      "case_id": "96"
+    },
+    {
+      "image": "data/DDTI_with_GT/all/96_2.png",
+      "mask": "data/DDTI_with_GT/all/96_2_mask.png",
+      "case_id": "96"
+    }
+  ]
+}

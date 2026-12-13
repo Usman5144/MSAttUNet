@@ -1,0 +1,9 @@
+dataset,split_a,split_b,image_a,image_b,same_path,same_file_hash,same_rgb_pixels
+busi,train,test,data/Dataset_BUSI_with_GT/malignant/malignant (145).png,data/Dataset_BUSI_with_GT/benign/benign (433).png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/233_2.png,data/DDTI_with_GT/all/150_1.png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/233_2.png,data/DDTI_with_GT/all/323_1.png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/326_1.png,data/DDTI_with_GT/all/150_1.png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/326_1.png,data/DDTI_with_GT/all/323_1.png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/349_1.png,data/DDTI_with_GT/all/150_1.png,False,True,True
+ddti,train,val,data/DDTI_with_GT/all/349_1.png,data/DDTI_with_GT/all/323_1.png,False,True,True
+ddti,train,test,data/DDTI_with_GT/all/353_2.png,data/DDTI_with_GT/all/396_1.png,False,True,True

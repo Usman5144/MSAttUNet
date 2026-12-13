@@ -1,0 +1,10 @@
+dataset,split,original,retained,quarantined,original_class_counts,retained_class_counts
+busi,train,546,463,83,"{""benign"": 306, ""malignant"": 147, ""normal"": 93}","{""benign"": 263, ""malignant"": 132, ""normal"": 68}"
+busi,val,156,149,7,"{""benign"": 87, ""malignant"": 42, ""normal"": 27}","{""benign"": 84, ""malignant"": 41, ""normal"": 24}"
+busi,test,78,78,0,"{""benign"": 44, ""malignant"": 21, ""normal"": 13}","{""benign"": 44, ""malignant"": 21, ""normal"": 13}"
+ddti,train,344,186,158,"{""unspecified"": 344}","{""unspecified"": 186}"
+ddti,val,87,72,15,"{""unspecified"": 87}","{""unspecified"": 72}"
+ddti,test,47,47,0,"{""unspecified"": 47}","{""unspecified"": 47}"
+tn3k,train,2303,2135,168,"{""0"": 1527, ""1"": 776}","{""0"": 1407, ""1"": 728}"
+tn3k,val,576,567,9,"{""0"": 378, ""1"": 198}","{""0"": 371, ""1"": 196}"
+tn3k,test,614,614,0,"{""0"": 378, ""1"": 236}","{""0"": 378, ""1"": 236}"

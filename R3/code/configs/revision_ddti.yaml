@@ -1,0 +1,72 @@
+dataset_name: ddti
+
+data:
+  manifest: splits_portable/ddti_grouped_seed42.json
+  image_size: [256, 256]
+  channels: 3
+
+augmentation:
+  enable: true
+  flip_left_right: true
+  flip_up_down: false
+  rotate_90: true
+  brightness_delta: 0.08
+  contrast_lower: 0.9
+  contrast_upper: 1.1
+  gaussian_noise_std: 0.02
+
+training:
+  batch_size: 4
+  epochs: 100
+  learning_rate: 0.0001
+  early_stopping_patience: 15
+  reduce_lr_patience: 6
+
+loss:
+  primary: dice_bce
+  bce_weight: 1.0
+  dice_weight: 1.0
+  focal_weight: 0.0
+  focal_gamma: 2.0
+
+metrics:
+  threshold: 0.5
+  hausdorff_percentile: 95
+
+models:
+  unet:
+    base_filters: 32
+    dropout: 0.1
+
+  resunet:
+    base_filters: 32
+    dropout: 0.1
+
+  attunet:
+    base_filters: 32
+    dropout: 0.1
+
+  attunet_ms:
+    base_filters: 32
+    dropout: 0.1
+    ms_dilations: [1, 2, 4]
+    use_global_pool: true
+
+  ms_attunet:
+    base_filters: 32
+    dropout: 0.1
+    ms_dilations: [1, 2, 4]
+    use_global_pool: true
+
+  unetpp:
+    base_filters: 32
+    dropout: 0.1
+    deep_supervision: false
+
+
+  adaptive_msattunet:
+    base_filters: 32
+    dropout: 0.1
+    ms_dilations: [1, 2, 4]
+    use_global_pool: true
+    gate_reduction: 4

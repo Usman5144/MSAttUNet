@@ -1,0 +1,13 @@
+{
+  "dataset": "ddti",
+  "model": "adaptive_msattunet",
+  "seed": 43,
+  "train_count": 186,
+  "val_count": 72,
+  "frozen_test_count": 47,
+  "batch_size": 4,
+  "epochs": 100,
+  "parameters": 11630138,
+  "tensorflow": "2.21.0",
+  "smoke": false
+}

@@ -1,0 +1,190 @@
+{
+  "manifests": {
+    "busi": {
+      "file": "busi_stratified_seed42.json",
+      "sha256": "bd65b26873aef325d54d9fbb8e2a616a0afd8258b49a96ca29cf2fd915e0d596",
+      "counts": {
+        "train": 546,
+        "val": 156,
+        "test": 78
+      },
+      "protocol": {
+        "split_seed": 42,
+        "stratified_by": "diagnosis",
+        "multi_mask_policy": "pixel-wise union of all provided masks",
+        "train_fraction": 0.7,
+        "val_fraction": 0.2,
+        "test_fraction": 0.1
+      }
+    },
+    "ddti": {
+      "file": "ddti_grouped_seed42.json",
+      "sha256": "5889c981c7c88a72d05c541cc4a835a4f7bea977c99b8d2dbd706df202fa4b62",
+      "counts": {
+        "train": 344,
+        "val": 87,
+        "test": 47
+      },
+      "protocol": {
+        "split_seed": 42,
+        "group_variable": "case_id",
+        "target_ratio": "70/20/10",
+        "case_leakage": false
+      }
+    },
+    "tn3k": {
+      "file": "tn3k_fold0_official_test.json",
+      "sha256": "c8b135856a098f2b54543794c93cf96fb97ef2ab958fe7c71c9d7d04145ce25c",
+      "counts": {
+        "train": 2303,
+        "val": 576,
+        "test": 614
+      },
+      "protocol": {
+        "validation_fold": 0,
+        "official_predefined_fold": true,
+        "official_test_set": true,
+        "training_seed_independent_split": true
+      }
+    }
+  },
+  "expected_unique_files": 9502,
+  "decoded_files": 9502,
+  "archive_files": 9502,
+  "local_fallback_files": 0,
+  "errors": 0,
+  "exact_cross_split_pairs": 8,
+  "near_duplicate_candidates": 996,
+  "case_overlap_rows": 0,
+  "hash_threshold": 8,
+  "patient_grouping_note": "Only explicit case_id fields are assessed. BUSI and TN3K lack patient identifiers in the frozen manifests; no patient-independence claim can be made solely from this audit.",
+  "near_duplicate_note": "pHash/dHash screening is heuristic. Candidates require visual adjudication; absence of candidates does not exclude all near duplicates or same-patient images.",
+  "splits": [
+    {
+      "dataset": "busi",
+      "split_a": "train",
+      "split_b": "val",
+      "images_a": 546,
+      "images_b": 156,
+      "checked_a": 546,
+      "checked_b": 156,
+      "exact_pairs": 0,
+      "near_candidates": 56,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    },
+    {
+      "dataset": "busi",
+      "split_a": "train",
+      "split_b": "test",
+      "images_a": 546,
+      "images_b": 78,
+      "checked_a": 546,
+      "checked_b": 78,
+      "exact_pairs": 1,
+      "near_candidates": 31,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    },
+    {
+      "dataset": "busi",
+      "split_a": "val",
+      "split_b": "test",
+      "images_a": 156,
+      "images_b": 78,
+      "checked_a": 156,
+      "checked_b": 78,
+      "exact_pairs": 0,
+      "near_candidates": 7,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    },
+    {
+      "dataset": "ddti",
+      "split_a": "train",
+      "split_b": "val",
+      "images_a": 344,
+      "images_b": 87,
+      "checked_a": 344,
+      "checked_b": 87,
+      "exact_pairs": 6,
+      "near_candidates": 146,
+      "case_ids_a": 271,
+      "case_ids_b": 78,
+      "case_overlap": 0
+    },
+    {
+      "dataset": "ddti",
+      "split_a": "train",
+      "split_b": "test",
+      "images_a": 344,
+      "images_b": 47,
+      "checked_a": 344,
+      "checked_b": 47,
+      "exact_pairs": 1,
+      "near_candidates": 78,
+      "case_ids_a": 271,
+      "case_ids_b": 39,
+      "case_overlap": 0
+    },
+    {
+      "dataset": "ddti",
+      "split_a": "val",
+      "split_b": "test",
+      "images_a": 87,
+      "images_b": 47,
+      "checked_a": 87,
+      "checked_b": 47,
+      "exact_pairs": 0,
+      "near_candidates": 15,
+      "case_ids_a": 78,
+      "case_ids_b": 39,
+      "case_overlap": 0
+    },
+    {
+      "dataset": "tn3k",
+      "split_a": "train",
+      "split_b": "val",
+      "images_a": 2303,
+      "images_b": 576,
+      "checked_a": 2303,
+      "checked_b": 576,
+      "exact_pairs": 0,
+      "near_candidates": 611,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    },
+    {
+      "dataset": "tn3k",
+      "split_a": "train",
+      "split_b": "test",
+      "images_a": 2303,
+      "images_b": 614,
+      "checked_a": 2303,
+      "checked_b": 614,
+      "exact_pairs": 0,
+      "near_candidates": 42,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    },
+    {
+      "dataset": "tn3k",
+      "split_a": "val",
+      "split_b": "test",
+      "images_a": 576,
+      "images_b": 614,
+      "checked_a": 576,
+      "checked_b": 614,
+      "exact_pairs": 0,
+      "near_candidates": 10,
+      "case_ids_a": 0,
+      "case_ids_b": 0,
+      "case_overlap": "not_available"
+    }
+  ]
+}

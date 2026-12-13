@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "bootstrap": "crossed resampling of shared seed and matched test-unit indices; DDTI case-level within-case image averages",
+  "paired_tests": "two-sided Wilcoxon on per-unit seed means; Holm across seven baselines within dataset/subset/metric; separate four-metric family for fixed/adaptive contrast",
+  "descriptive": "DDTI case-weighted primary; image-weighted descriptive means included separately",
+  "limitations": "three training seeds; bootstrap uncertainty conditional on observed runs; BUSI and TN3K patient identities unavailable in original manifests"
+}

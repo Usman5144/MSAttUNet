@@ -1,0 +1,27 @@
+{
+  "dataset": "ddti",
+  "architecture": "R50-ViT-B_16",
+  "seed": 42,
+  "train_count": 186,
+  "val_count": 72,
+  "frozen_test_count": 47,
+  "image_size": [
+    256,
+    256
+  ],
+  "batch_size": 4,
+  "epochs_requested": 100,
+  "epochs_completed": 44,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + (1 - per-image soft Dice)",
+  "dice_smooth": 1e-06,
+  "early_stopping_patience": 15,
+  "reduce_lr_patience": 6,
+  "parameters": 105322001,
+  "pretrained_npz": "/root/MSAttUNet_R3/external_baselines/TransUNet/pretrained/R50+ViT-B_16.npz",
+  "pretrained_sha256": "ff009bf39bb4f9198b834cfe46aba2bfdaf730e933ab3e3c4b1edf4226eaafbe",
+  "torch_version": "2.3.0a0+40ec155e58.nv24.03",
+  "cuda_available": true,
+  "smoke": false
+}

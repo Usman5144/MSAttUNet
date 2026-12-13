@@ -1,0 +1,13 @@
+{
+  "dataset": "busi",
+  "model": "attunet",
+  "seed": 42,
+  "train_count": 463,
+  "val_count": 149,
+  "frozen_test_count": 78,
+  "batch_size": 8,
+  "epochs": 100,
+  "parameters": 7859637,
+  "tensorflow": "2.21.0",
+  "smoke": false
+}

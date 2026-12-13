@@ -1,0 +1,28 @@
+{
+  "dataset": "busi",
+  "architecture": "LGFFM",
+  "backbone": "original SAM2 Hiera-Large",
+  "seed": 43,
+  "train_count": 463,
+  "val_count": 149,
+  "frozen_test_count": 78,
+  "image_size": [
+    256,
+    256
+  ],
+  "batch_size": 8,
+  "epochs_requested": 100,
+  "epochs_completed": 41,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + (1 - per-image soft Dice)",
+  "normalization": "ImageNet mean/std after matched augmentation",
+  "total_parameters": 227169265,
+  "trainable_parameters": 15019969,
+  "frozen_parameters": 212149296,
+  "sam2_checkpoint": "/root/MSAttUNet_R3/external_baselines/LGFFM/checkpoints/sam2_hiera_large.pt",
+  "sam2_sha256": "7442e4e9b732a508f80e141e7c2913437a3610ee0c77381a66658c3a445df87b",
+  "torch_version": "2.3.0a0+40ec155e58.nv24.03",
+  "device": "cuda",
+  "smoke": false
+}

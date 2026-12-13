@@ -1,0 +1,10 @@
+dataset,split_a,split_b,images_a,images_b,checked_a,checked_b,exact_pairs,near_candidates,case_ids_a,case_ids_b,case_overlap
+busi,train,val,546,156,546,156,0,56,0,0,not_available
+busi,train,test,546,78,546,78,1,31,0,0,not_available
+busi,val,test,156,78,156,78,0,7,0,0,not_available
+ddti,train,val,344,87,344,87,6,146,271,78,0
+ddti,train,test,344,47,344,47,1,78,271,39,0
+ddti,val,test,87,47,87,47,0,15,78,39,0
+tn3k,train,val,2303,576,2303,576,0,611,0,0,not_available
+tn3k,train,test,2303,614,2303,614,0,42,0,0,not_available
+tn3k,val,test,576,614,576,614,0,10,0,0,not_available

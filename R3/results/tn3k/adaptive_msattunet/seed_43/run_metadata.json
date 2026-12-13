@@ -1,0 +1,13 @@
+{
+  "dataset": "tn3k",
+  "model": "adaptive_msattunet",
+  "seed": 43,
+  "train_count": 2135,
+  "val_count": 567,
+  "frozen_test_count": 614,
+  "batch_size": 8,
+  "epochs": 100,
+  "parameters": 11630138,
+  "tensorflow": "2.21.0",
+  "smoke": false
+}
